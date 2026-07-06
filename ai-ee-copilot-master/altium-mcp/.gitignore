@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+server/.venv/
+venv/
+
+# Python bytecode
+__pycache__/
+__Previews/
+History/
+*.py[cod]
+*.egg-info/
+
+# Local configuration (machine-specific paths)
+server/config.json
+
+# Logs
+*.log
+
+# Legacy bundled dependencies
+server/lib/
+
+# Build artifacts
+build/
+dist/
+wheels/
+*.dxt
+
+# OS files
+.DS_Store
+Thumbs.db

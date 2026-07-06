@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip -q ai-ee-copilot-master.zip -d .)",
+      "Bash(python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(npm --version)",
+      "Bash(pnpm --version)",
+      "Bash(python setup_env.py --python)",
+      "Bash(python -m venv .venv)",
+      "Bash(.venv/Scripts/python -m pip install --upgrade pip --quiet)",
+      "Bash(.venv/Scripts/python -m pip install -r backend/requirements.txt)",
+      "Bash(npx electron *)",
+      "Bash(.venv/Scripts/python -c \"import fastapi,uvicorn,sqlalchemy,chromadb,anthropic,openai; print\\('All key Python deps OK'\\)\")",
+      "Bash(pnpm config *)"
+    ]
+  }
+}
